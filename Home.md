@@ -1,2 +1,10 @@
+新建了一个仓库，利用 github 自带的项目维基功能
 
-用 github 的项目 wiki 功能放些临时的东西。
+存放些临时的文档。
+
+
+
+
+附：
+
+发现自己还是会忘记，把 github wiki 的[[语法|https://github.com/github/gollum/wiki]]贴在这里
