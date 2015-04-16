@@ -44,7 +44,7 @@ $ docker run -d -P -v ~/gollum:/root/wikidata suttang/gollum --allow-uploads --m
 $ docker port 7ee8
 4567/tcp -> 0.0.0.0:49157
 ```
-在浏览器地址栏打开 0.0.0.0:49157 即可
+在浏览器地址栏打开 0.0.0.0:49157 即可  
 详细的docker的命令请看作者的[说明](https://registry.hub.docker.com/u/suttang/gollum/)
 ### 4. 同步到github
 
