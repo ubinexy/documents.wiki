@@ -37,17 +37,11 @@ $ docker pull suttang/gollum
 $ git clone https://github.com/ubinexy/documents.wiki.git ~/gollum
 $ cd ~/gollum
 $ docker run -d -P -v ~/gollum:/root/wikidata suttang/gollum --allow-uploads --mathjax
-```
-返回
-```
 7ee88effc6e451de94d0012ef8519e4d643c3100607b3312bc63d3f2f59c804d
 ```
 查看分配的端口
 ```
 $ docker port 7ee8
-```
-返回
-```
 4567/tcp -> 0.0.0.0:49157
 ```
 在浏览器地址栏打开 0.0.0.0:49157 即可
