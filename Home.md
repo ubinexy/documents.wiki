@@ -23,17 +23,17 @@ test
 过程不详细说了,记得最后改下docker的权限
 2. 安装gollum
 ```
-docker search gollum
+$ docker search gollum
 ```
 可以看到不少现成的镜像,我果断选择starred数最多的
 ```
-docker pull suttang/gollum
+$ docker pull suttang/gollum
 ```
 大概600多兆,速度也不算慢. 
 3. 运行gollum
 比如, 我在主目录下新建了 gollum 文件夹,用于和 github 仓库上的 wiki 同步
 ```
- docker run -d -P -v ~/gollum:/root/wikidata suttang/gollum --allow-uploads --mathjax
+$ docker run -d -P -v ~/gollum:/root/wikidata suttang/gollum --allow-uploads --mathjax
 ```
 返回
 ```
@@ -41,7 +41,7 @@ docker pull suttang/gollum
 ```
 查看分配的端口
 ```
-docker port 7e88
+$ docker port 7e88
 ```
 返回
 ```
