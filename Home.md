@@ -44,7 +44,7 @@ $ docker run -d -P -v ~/gollum:/root/wikidata suttang/gollum --allow-uploads --m
 ```
 查看分配的端口
 ```
-$ docker port 7e88
+$ docker port 7ee8
 ```
 返回
 ```
