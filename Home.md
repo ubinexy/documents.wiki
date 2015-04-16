@@ -32,8 +32,9 @@ $ docker pull suttang/gollum
 大概600多兆,速度也不算慢. 
 ### 3. 运行gollum
 
-比如, 我在主目录下新建了 gollum 文件夹,用于和 github 仓库上的 wiki 同步
+比如, 我在本地的 `~/gollum` 用于和 github 的 ubinexy/documents.wiki 同步
 ```
+$ git clone https://github.com/ubinexy/documents.wiki.git ~/gollum
 $ docker run -d -P -v ~/gollum:/root/wikidata suttang/gollum --allow-uploads --mathjax
 ```
 返回
