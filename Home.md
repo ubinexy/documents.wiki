@@ -35,6 +35,11 @@ $ docker pull suttang/gollum
 比如, 我在本地的 `~/gollum` 用于和 github 的 ubinexy/documents.wiki 同步
 ```
 $ git clone https://github.com/ubinexy/documents.wiki.git ~/gollum
+正克隆到 'gollum'...
+	remote: Counting objects: 31, done.
+remote: Total 31 (delta 0), reused 0 (delta 0), pack-reused 31
+Unpacking objects: 100% (31/31), done.
+检查连接... 完成。
 $ cd ~/gollum
 $ docker run -d -P -v ~/gollum:/root/wikidata suttang/gollum --allow-uploads --mathjax
 7ee88effc6e451de94d0012ef8519e4d643c3100607b3312bc63d3f2f59c804d
