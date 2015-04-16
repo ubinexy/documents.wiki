@@ -20,6 +20,32 @@ test
 我把自己的安装过程记录下. 我的安装环境是ubuntu 14.04
 
 1. 安装docker
-apt-get install docker-io,然后改权限
-2. 
+过程不详细说了,记得最后改下docker的权限
+2. 安装gollum
+```
+docker search gollum
+```
+可以看到不少现成的镜像,我果断选择starred数最多的
+```
+docker pull suttang/gollum
+```
+大概600多兆,速度也不算慢. 
+3. 运行gollum
+比如, 我在主目录下新建了 gollum 文件夹,用于和 github 仓库上的 wiki 同步
+```
+ docker run -d -P -v ~/gollum:/root/wikidata suttang/gollum --allow-uploads --mathjax
+```
+返回
+```
+7ee88effc6e451de94d0012ef8519e4d643c3100607b3312bc63d3f2f59c804d
+```
+查看分配的端口
+```
+docker port 7e88
+```
+返回
+```
+4567/tcp -> 0.0.0.0:49157
+```
+在浏览器上打开 0.0.0.0:49157 即可
 
