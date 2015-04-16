@@ -31,6 +31,7 @@ $ docker pull suttang/gollum
 ```
 大概600多兆,速度也不算慢. 
 3. 运行gollum
+
 比如, 我在主目录下新建了 gollum 文件夹,用于和 github 仓库上的 wiki 同步
 ```
 $ docker run -d -P -v ~/gollum:/root/wikidata suttang/gollum --allow-uploads --mathjax
@@ -49,3 +50,10 @@ $ docker port 7e88
 ```
 在浏览器上打开 0.0.0.0:49157 即可
 
+4. 同步到github
+
+```
+git add .
+git commit -m '....'
+git push origin master
+```
