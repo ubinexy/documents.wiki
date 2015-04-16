@@ -35,6 +35,7 @@ $ docker pull suttang/gollum
 比如, 我在本地的 `~/gollum` 用于和 github 的 ubinexy/documents.wiki 同步
 ```
 $ git clone https://github.com/ubinexy/documents.wiki.git ~/gollum
+$ cd ~/gollum
 $ docker run -d -P -v ~/gollum:/root/wikidata suttang/gollum --allow-uploads --mathjax
 ```
 返回
@@ -49,7 +50,7 @@ $ docker port 7e88
 ```
 4567/tcp -> 0.0.0.0:49157
 ```
-在浏览器上打开 0.0.0.0:49157 即可
+在浏览器地址栏打开 0.0.0.0:49157 即可
 
 ### 4. 同步到github
 
